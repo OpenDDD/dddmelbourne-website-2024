@@ -64,7 +64,7 @@
     "playwright": "^1.62.1",
     "rimraf": "^3.0.2",
     "typescript": "^5.8.3",
-    "typescript-eslint": "^8.33.0"
+    "typescript-eslint": "^8.74.0"
   },
   "engines": {
     "node": ">=20.9.0"
