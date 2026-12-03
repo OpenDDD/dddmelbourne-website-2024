@@ -1,0 +1,54 @@
+.details {
+  margin-bottom: 0.625rem;
+  background-color: var(--color-light-grey);
+}
+
+.details[open] .summary span::after {
+  background-position: -16px -61px;
+}
+
+.summary {
+  list-style: none;
+}
+
+.summary:focus {
+  outline: 3px solid var(--color-link-focus-bg);
+}
+
+.summary::-webkit-details-marker {
+  display: none;
+}
+
+.summary span {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.8125rem 0.9375rem 0.8125rem;
+  cursor: pointer;
+  font-size: var(--font-size-default);
+  font-weight: var(--font-weight-bold);
+}
+
+.summary span::after {
+  display: block;
+  width: 16px;
+  height: 16px;
+  flex-grow: 0;
+  flex-shrink: 0;
+  margin-left: 0.625rem;
+  content: '';
+  background-image: url('/static/images/sprite.png');
+  background-position: -68px -61px;
+}
+
+.body {
+  padding: var(--space-md);
+}
+
+.body p {
+  margin-bottom: var(--space-md);
+}
+
+.body > *:last-child {
+  margin-bottom: 0;
+}
