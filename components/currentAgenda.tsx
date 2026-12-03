@@ -133,7 +133,7 @@ export const CurrentAgenda = ({
                   <AgendaSession
                     room={4}
                     isWorkshop
-                    sessionId="1646dec1-ebd3-43f5-8721-4ba8c3ed6f38"
+                    sessionId="1346533"
                     renderTitle={(title) => (
                       <StyledAgendaTitle>{title}</StyledAgendaTitle>
                     )}
@@ -155,7 +155,7 @@ export const CurrentAgenda = ({
                     room={4}
                     isWorkshop
                     isWorkshopContinuation
-                    sessionId="1646dec1-ebd3-43f5-8721-4ba8c3ed6f38"
+                    sessionId="1346533"
                     renderTitle={(title) => (
                       <StyledAgendaTitle>{title}<br />(continued)</StyledAgendaTitle>
                     )}
@@ -192,7 +192,7 @@ export const CurrentAgenda = ({
                   <AgendaSession
                     room={4}
                     isWorkshop
-                    sessionId="cfeb88e1-7d98-49c0-8c4c-a25e03ce5807"
+                    sessionId="1319661"
                     renderTitle={(title) => (
                       <StyledAgendaTitle>{title}</StyledAgendaTitle>
                     )}
@@ -214,7 +214,7 @@ export const CurrentAgenda = ({
                     room={4}
                     isWorkshop
                     isWorkshopContinuation
-                    sessionId="cfeb88e1-7d98-49c0-8c4c-a25e03ce5807"
+                    sessionId="1319661"
                     renderTitle={(title) => (
                       <StyledAgendaTitle>{title}<br />(continued)</StyledAgendaTitle>
                     )}
