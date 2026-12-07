@@ -25,8 +25,24 @@ const platinumSponsors: Sponsor[] = [
     url: 'https://www.netwealth.com.au/',
   },
 ]
-const goldSponsors: Sponsor[] = []
-const silverSponsors: Sponsor[] = []
+const goldSponsors: Sponsor[] = [
+  {
+    id: '2027-twilio',
+    imageUrl: '/static/images/sponsors/2026-twilio.png',
+    name: 'Twilio',
+    type: SponsorType.Gold,
+    url: 'https://www.twilio.com/',
+  },
+]
+const silverSponsors: Sponsor[] = [
+  {
+    id: '2027-fastmail',
+    imageUrl: '/static/images/sponsors/2027-fastmail.png',
+    name: 'Fastmail',
+    type: SponsorType.Silver,
+    url: 'https://www.fastmail.com/',
+  },
+]
 const coffeeCartSponsors: Sponsor[] = [
   {
     id: '2027-rea',
@@ -39,12 +55,22 @@ const coffeeCartSponsors: Sponsor[] = [
   {
     id: '2027-aiea',
     imageUrl: '/static/images/sponsors/2027-aiei.png',
-    name: 'AI Engineering Melbourne',
+    name: 'AI Engineer Melbourne',
     type: SponsorType.CoffeeCart,
     url: 'https://webdirections.org/ai-engineer-melbourne/',
   },
 ]
-const serviceSponsors: Sponsor[] = []
+const serviceSponsors: Sponsor[] = [
+  {
+    id: '2027-luminary',
+    imageUrl: '/static/images/sponsors/2026-luminary.png',
+    name: 'Luminary',
+    type: SponsorType.Service,
+    serviceProvided: 'Wi-Fi',
+    url: 'https://luminary.com/',
+    logoSize: '40',
+  },
+]
 const communityPartners: Sponsor[] = []
 
 const Sponsors: Sponsor[] = [
