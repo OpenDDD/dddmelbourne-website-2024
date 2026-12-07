@@ -129,7 +129,7 @@ export const CurrentAgenda = ({
                   </AgendaSession>
                   <AgendaSession room={1} sessionId="1296693" />
                   <AgendaSession room={2} sessionId="1323579" />
-                  <AgendaSession room={3} sessionId="1325453" />
+                  <AgendaSession room={3} sessionId="1343604" />
                   <AgendaSession
                     room={4}
                     isWorkshop
