@@ -1,9 +1,15 @@
 import { css } from '@emotion/react'
 import { theme } from './theme'
+import { calcRem } from './calcRem'
 
 export const globalCSS = css`
   html {
     scroll-behavior: smooth;
+    --color-light-grey: ${theme.colors.lightGrey};
+    --color-link-focus-bg: ${theme.colors.linkFocusBg};
+    --font-size-default: ${theme.fonts.defaultSize}px;
+    --font-weight-bold: ${theme.weights.bold};
+    --space-md: ${calcRem(theme.metrics.md)};
   }
   body {
     font-family: ${theme.fonts.main};

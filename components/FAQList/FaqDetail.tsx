@@ -1,19 +1,19 @@
 import { Fragment } from 'react'
 import { FAQ } from 'config/types'
-import { StyledDetails, StyledDetailsBody, StyledSummary } from './FaqDetail.styled'
 import { Text } from 'components/global/text'
+import styles from './FaqDetail.module.css'
 
 export interface FaqDetailProps {
   faq: FAQ
 }
 
 export const FaqDetail = ({ faq }: FaqDetailProps) => (
-  <StyledDetails>
-    <StyledSummary>
+  <details className={styles.details}>
+    <summary className={styles.summary}>
       <span>{faq.Question}</span>
-    </StyledSummary>
-    <StyledDetailsBody>
+    </summary>
+    <div className={styles.body}>
       {faq.Answer ? <Text>{faq.Answer}</Text> : <Fragment>{faq.AnswerWithoutParagraph}</Fragment>}
-    </StyledDetailsBody>
-  </StyledDetails>
+    </div>
+  </details>
 )
