@@ -1,0 +1,12 @@
+[
+  {
+    "route": "/faq",
+    "viewport": "desktop",
+    "file": "faq-desktop.png"
+  },
+  {
+    "route": "/faq",
+    "viewport": "mobile",
+    "file": "faq-mobile.png"
+  }
+]
